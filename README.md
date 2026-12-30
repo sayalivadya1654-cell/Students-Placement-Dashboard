@@ -1,6 +1,6 @@
 # 📊 Student Placement Data Analysis Dashboard
 
-An interactive **Power BI dashboard** built to analyze student placement data and identify insights across academic performance, placement outcomes, salary packages, courses, cities, and student performance.
+An interactive **Power BI dashboard** built to analyze student placement data and identify insights across placement outcomes, academic performance, salary packages, courses, cities, and student performance.
 
 ## 🎯 Project Objective
 
@@ -26,7 +26,23 @@ The dashboard helps analyze:
 
 ## 📊 Dashboard Highlights
 
-### Overview Page
+### 🏠 Home Page
+
+The Home Page provides an overall view of student placement outcomes and student distribution.
+
+- Active backlog student analysis
+- Course-wise student distribution
+- Placed vs Not Placed analysis
+- Home-city distribution
+- Student performance analysis
+- Placement Mode filter
+- Industry/course analysis
+
+The dashboard shows approximately **3.06K placed students (61.14%)** and **1.94K not-placed students (38.86%)**.
+
+### 📈 Overview Page
+
+The Overview Page provides key academic, placement, and student-performance metrics.
 
 - Total Students: **5K**
 - Average CGPA: **7.19**
@@ -34,31 +50,21 @@ The dashboard helps analyze:
 - Average Salary Package: **8.89 LPA**
 - Maximum Certifications: **7**
 - Maximum Internships: **5**
-- Year-wise salary and graduation analysis
+- Year-wise salary package analysis
+- Graduation-year analysis
 - Gender distribution
 - Hackathon participation
 - College tier analysis
 
-### Home Page
-
-- Active backlog analysis
-- Course-wise distribution
-- Placed vs Not Placed analysis
-- Home-city distribution
-- Student performance analysis
-- Placement Mode filter
-
-The dashboard shows approximately **3.06K placed students (61.14%)** and **1.94K not-placed students (38.86%)**.
-
 ## 🖼️ Dashboard Preview
 
-### Overview
-
-![Student Placement Dashboard - Overview](screenshots/overview.png)
-
-### Home
+### 🏠 Home Page
 
 ![Student Placement Dashboard - Home](screenshots/home.png)
+
+### 📈 Overview Page
+
+![Student Placement Dashboard - Overview](screenshots/overview.png)
 
 ## 📁 Project Structure
 
@@ -71,8 +77,8 @@ Student_Placement_dashboard/
 ├── README.md
 │
 └── screenshots/
-    ├── overview.png
-    └── home.png
+    ├── home.png
+    └── overview.png
 ```
 
 ## 🚀 How to Use
