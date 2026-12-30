@@ -1,4 +1,5 @@
-📊 Student Placement Data Analysis Dashboard
+# 📊 Student Placement Data Analysis Dashboard
+
 An interactive Power BI dashboard built to analyze student placement data and identify insights related to academic performance, placement outcomes, salary packages, courses, cities, student performance, and other placement-related factors.
 📌 Project Overview
 This project contains a 2-page Power BI dashboard:
